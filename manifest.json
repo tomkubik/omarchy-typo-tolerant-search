@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.tomkubik.typo-tolerant-search",
+  "name": "Typo-Tolerant Menu Search",
+  "version": "1.0.0",
+  "author": "Tom Kubik",
+  "license": "MIT",
+  "description": "Misspelled an app or setting in the Omarchy menu? Adds a zero-dependency typo-tolerant fallback when exact search finds nothing.",
+  "kinds": [
+    "menu",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "menu": "Menu.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Typo-Tolerant Menu Search",
+    "description": "Launches the Omarchy menu with typo-tolerant search fallback",
+    "category": "Compositor",
+    "allowMultiple": false,
+    "defaultSection": "left"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.menu"
+  }
+}
